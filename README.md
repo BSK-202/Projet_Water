@@ -4,12 +4,12 @@
 
 ### Plateforme mobile de sensibilisation, de suivi et de réduction de la consommation d'eau
 
-[![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)](https://flutter.dev/)
-[![Dart](https://img.shields.io/badge/Dart-3.7-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)](https://dart.dev/)
-[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge\&logo=python\&logoColor=white)](https://www.python.org/)
-[![Flask](https://img.shields.io/badge/Flask-2.x-000000?style=for-the-badge\&logo=flask\&logoColor=white)](https://flask.palletsprojects.com/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)](https://www.postgresql.org/)
-[![Firebase](https://img.shields.io/badge/Firebase-Auth-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)](https://firebase.google.com/)
+[![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
+[![Dart](https://img.shields.io/badge/Dart-3.7-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev/)
+[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Flask](https://img.shields.io/badge/Flask-2.x-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Firebase](https://img.shields.io/badge/Firebase-Auth-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
 
 **Sensibiliser • Mesurer • Agir • Économiser**
 
@@ -370,23 +370,11 @@ Projet_Water/
 
 ---
 
-# 📸 Captures d'écran
+# 📸 Aperçu de l'application
 
-Les captures d'écran du projet peuvent être placées dans :
+Les écrans principaux couvrent l'authentification, le suivi de consommation, les défis, la carte, le classement et les factures.
 
-```text
-docs/screenshots/
-```
-
-Exemple :
-
-| Authentification                     | Tableau de bord                              | Défis                                          |
-| ------------------------------------ | -------------------------------------------- | ---------------------------------------------- |
-| ![Login](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/dashboard.png) | ![Challenges](docs/screenshots/challenges.png) |
-
-| Carte                            | Classement                               | Factures                                   |
-| -------------------------------- | ---------------------------------------- | ------------------------------------------ |
-| ![Map](docs/screenshots/map.png) | ![Ranking](docs/screenshots/ranking.png) | ![Invoices](docs/screenshots/invoices.png) |
+Les captures réelles du projet restent à ajouter dans `docs/screenshots/`.
 
 ---
 
@@ -705,19 +693,19 @@ Tous droits réservés © 2026 **BSK-202**.
 
 ### BSK-202
 
-[![GitHub](https://img.shields.io/badge/GitHub-BSK--202-181717?style=for-the-badge\&logo=github)](https://github.com/BSK-202)
+[![GitHub](https://img.shields.io/badge/GitHub-BSK--202-181717?style=for-the-badge&logo=github)](https://github.com/BSK-202)
 
 ### fadmajadda
 
-[![GitHub](https://img.shields.io/badge/GitHub-fadmajadda-181717?style=for-the-badge\&logo=github)](https://github.com/fadmajadda)
+[![GitHub](https://img.shields.io/badge/GitHub-fadmajadda-181717?style=for-the-badge&logo=github)](https://github.com/fadmajadda)
 
 ### Binta
 
-[![GitHub](https://img.shields.io/badge/GitHub-Binta-181717?style=for-the-badge\&logo=github)](https://github.com/binta1112)
+[![GitHub](https://img.shields.io/badge/GitHub-Binta-181717?style=for-the-badge&logo=github)](https://github.com/binta1112)
 
 ### Chebila
 
-[![GitHub](https://img.shields.io/badge/GitHub-Chebila-181717?style=for-the-badge\&logo=github)](https://github.com/Chebila)
+[![GitHub](https://img.shields.io/badge/GitHub-Chebila-181717?style=for-the-badge&logo=github)](https://github.com/Chebila)
 
 </div>
 
