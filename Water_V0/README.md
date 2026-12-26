@@ -1,16 +1,35 @@
-# water_v0
+# Projet Water — Application Flutter
 
-A new Flutter project.
+Application mobile de suivi de consommation d'eau, de défis et d'analyse des factures, connectée au backend Flask du projet.
 
-## Getting Started
+## Fonctionnalités
 
-This project is a starting point for a Flutter application.
+- Inscription et gestion des profils.
+- Suivi des consommations et visualisation des factures.
+- Défis, badges et classement des familles.
+- Cartographie et invitations.
 
-A few resources to get you started if this is your first Flutter project:
+## Lancer l'application
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Prérequis : SDK Flutter, émulateur ou appareil compatible, backend Flask configuré.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Depuis la racine du dépôt :
+
+```bash
+cd Water_V0
+flutter pub get
+flutter run
+```
+
+Vérifier que l'application cible l'adresse du backend accessible depuis l'appareil ou l'émulateur. Configurer les services Firebase et cartographiques selon l'environnement local.
+
+## Organisation
+
+`lib/main.dart` est le point d'entrée. Les dossiers `models/`, `providers/`, `screens/`, `services/` et `widgets/` séparent les modèles, l'état, les vues et les échanges avec l'API.
+
+```bash
+flutter analyze
+flutter test
+```
+
+Pour démarrer le backend et PostgreSQL, consulter le [README principal](../README.md).
