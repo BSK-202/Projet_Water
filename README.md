@@ -17,6 +17,18 @@
 
 ---
 
+## Le projet en bref
+
+| Besoin | Solution |
+| :--- | :--- |
+| Suivre la consommation d'eau | Import de factures et visualisation de l'historique |
+| Encourager les économies | Défis, points et récompenses |
+| Centraliser les données du foyer | Application Flutter et API Flask / PostgreSQL |
+
+**Accès rapide :** [Fonctionnalités](#-fonctionnalités) · [Architecture](#-architecture) · [Installation](#-installation) · [API REST](#-api-rest) · [Tests](#-tests)
+
+---
+
 ## 📖 À propos
 
 **Projet Water** est une application mobile développée avec **Flutter**, accompagnée d'un backend **Python / Flask** et d'une base de données **PostgreSQL**.
@@ -274,51 +286,36 @@ Le projet adopte une architecture séparant l'application mobile, l'API backend 
 
 # 📁 Structure du projet
 
+Les deux composants applicatifs principaux sont :
+
 ```text
 Projet_Water/
-│
-├── Water_V0/
+├── Water_V0/              # Application Flutter
 │   ├── lib/
+│   │   ├── main.dart
 │   │   ├── models/
 │   │   ├── providers/
 │   │   ├── screens/
 │   │   ├── services/
-│   │   ├── widgets/
-│   │   └── main.dart
-│   │
-│   ├── android/
-│   ├── ios/
-│   ├── web/
+│   │   └── widgets/
+│   ├── assets/
 │   └── pubspec.yaml
-│
-├── Python/
+├── Python/                # API Flask
 │   ├── app.py
 │   ├── db.py
-│   │
-│   ├── auth/
-│   │   ├── login.py
-│   │   └── registration.py
-│   │
-│   ├── gamification/
-│   │   ├── habitudes.py
-│   │   ├── socio.py
-│   │   └── recompense.py
-│   │
-│   ├── factures/
-│   │   └── pdf_extraction.py
-│   │
-│   ├── notifications/
-│   │   └── notification.py
-│   │
-│   └── local/
-│       ├── adresse.py
-│       └── getFamillies.py
-│
-├── docs/
-│   └── screenshots/
-│
+│   ├── login.py
+│   ├── registration.py
+│   ├── habitudes.py
+│   ├── socio.py
+│   ├── recompense.py
+│   ├── pdf_extraction.py
+│   ├── notification.py
+│   ├── adresse.py
+│   └── getFamillies.py
 └── README.md
 ```
+
+Consulter le [guide Flutter](Water_V0/README.md) pour lancer la partie mobile.
 
 ---
 
@@ -456,7 +453,7 @@ http://127.0.0.1:5000
 
 ## 4. Installer l'application Flutter
 
-Depuis le dossier du projet Flutter :
+Depuis la racine du dépôt (ouvrir un autre terminal si Flask fonctionne déjà) :
 
 ```bash
 cd Water_V0
